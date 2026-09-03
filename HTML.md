@@ -12,3 +12,5 @@ body {
     background-color: #fafafa;
 }
 ```
+
+> "여기에 애니메이션 속 가슴을 울린 명대사를 박아두세요."
